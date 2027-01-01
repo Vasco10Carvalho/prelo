@@ -28,7 +28,8 @@ A língua escolhe-se em **Definições › Geral**.
 
 - O LaTeX já vem na app. No primeiro PDF é preciso internet, para descarregar os pacotes, e pode demorar uns minutos.
 - Os teus projetos ficam guardados no teu computador.
-- A ajuda da IA é opcional. Usa a tua conta do Claude ou do Codex, com a ferramenta oficial instalada, e só envia texto quando carregas no botão.
+- A ajuda da IA é opcional. Usa a tua conta do Claude, do Codex ou do Gemini, com a ferramenta oficial instalada, e só envia texto quando carregas no botão.
+- Não tens nenhum plano pago? O Gemini funciona com uma conta Google grátis, com um limite de uso e a partir dos 18 anos. Em **Definições**, o Prelo ajuda-te a instalar a ferramenta e a iniciar sessão. A Google pode usar o texto enviado para melhorar os produtos dela; a app mostra como desligar isso.
 
 ---
 
@@ -41,4 +42,4 @@ Write theses, reports and scientific articles in LaTeX without having to know La
 
 If it opens in Portuguese, go to **Definições › Geral** and choose **English**.
 
-LaTeX is included. Your first PDF needs an internet connection to download packages and can take a few minutes. Your projects stay on your computer. AI help is optional: it uses your own Claude or Codex account and only sends text when you click.
+LaTeX is included. Your first PDF needs an internet connection to download packages and can take a few minutes. Your projects stay on your computer. AI help is optional: it uses your own Claude, Codex or Gemini account and only sends text when you click. Gemini works with a free Google account, with a usage limit, for ages 18 and over; Google may use the text you send to improve its products, and the app shows how to turn that off.
